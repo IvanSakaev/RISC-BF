@@ -148,6 +148,10 @@ class Cell:
             self.change(-1)
         mod.change(base)
 
+        # cell, mod, temp1, temp2, output
+        # >----------------<
+        # [>+ >+<[>-]>[-<---------------->>>+< temp2 ] <<< cell -]>++++++++++++++++<
+
     def cell_rel(self, n: int):
         """
         Returns cell that is n cells right
