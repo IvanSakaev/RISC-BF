@@ -24,7 +24,7 @@ class ShiftLeft(Instruction):
             if self.src != self.dst:
                 self.dst.clear_big()
                 self.src.copy_big(self.dst)
-                return
+            return
 
         shift_big = scraps[0]  # shift / 4
         shift_small = scraps[1]  # shift % 4
@@ -145,7 +145,7 @@ class ShiftRight(Instruction):
             if self.src != self.dst:
                 self.dst.clear_big()
                 self.src.copy_big(self.dst)
-                return
+            return
 
         shift_big = scraps[0]  # shift / 4
         shift_small = scraps[1]  # shift % 4
@@ -253,7 +253,7 @@ class ShiftRightArithmetic(Instruction):
             if self.src != self.dst:
                 self.dst.clear_big()
                 self.src.copy_big(self.dst)
-                return
+            return
 
         shift_big = scraps[0]  # shift / 4
         shift_small = scraps[1]  # shift % 4
